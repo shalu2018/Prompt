@@ -1,0 +1,9 @@
+{
+  "name": "Echoes of the Wild: 2026",
+  "description": "A reimagined creature-catching game that uses Gemini AI to manifest unique 'Spirits' based on your real-world location and environment, featuring AI-narrated battles and voice-linked interactions.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
